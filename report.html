@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Falcons POS - Report</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="report-screen">
+        <button type="button" class="report-side-btn" id="print-report-btn">
+            <i class="fa-solid fa-print" style="font-size: 32px;"></i>
+            <span>اطبع</span>
+        </button>
+
+        <div class="report-paper" dir="rtl">
+            <div class="report-top-badge" dir="ltr">Simple</div>
+
+            <div class="report-date-row">
+                <span>اليوم:</span>
+                <span id="report-date" dir="ltr">12/11/2026</span>
+            </div>
+
+            <div class="report-total-banner">
+                <span>الإجمالي الكلي:</span>
+                <span id="report-grand-total" dir="ltr">0</span>
+            </div>
+
+            <div class="report-section">
+                <div class="report-section-title">الكاش</div>
+                <div class="report-section-values" dir="ltr">
+                    <span id="cash-amount">0</span>
+                    <span id="cash-count">0</span>
+                </div>
+            </div>
+
+            <div class="report-section">
+                <div class="report-section-title">الفيزا</div>
+                <div class="report-section-values" dir="ltr">
+                    <span id="visa-amount">0</span>
+                    <span id="visa-count">0</span>
+                </div>
+            </div>
+
+            <div class="report-section">
+                <div class="report-section-title" dir="ltr">CL</div>
+                <div class="report-section-values" dir="ltr">
+                    <span id="cl-amount">0000</span>
+                    <span id="cl-count">0</span>
+                </div>
+            </div>
+
+            <div class="report-section">
+                <div class="report-section-title">الخصم</div>
+                <div class="report-section-values" dir="ltr">
+                    <span id="discount-amount">0000</span>
+                    <span id="discount-count">0</span>
+                </div>
+            </div>
+
+            <div class="report-footer-meta">
+                <div class="report-meta-line">
+                    <span>انا اللي طبعت:</span>
+                    <span id="printed-by" dir="ltr">TheShayhn</span>
+                </div>
+                <div class="report-meta-line">
+                    <span>طبعته:</span>
+                    <span id="printed-at" dir="ltr">12/11/2026&nbsp;&nbsp;&nbsp;3:19 PM</span>
+                </div>
+            </div>
+        </div>
+
+        <button type="button" class="report-side-btn" id="close-report-btn">
+            <span class="report-close-x">X</span>
+            <span>خلاص</span>
+        </button>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

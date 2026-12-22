@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Falcons POS - Order Screen</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="pos-container">
+        <section class="receipt-panel">
+            <div class="receipt-header">
+                <div id="order-date">12/11/2026</div>
+                <div id="table-number">T.12</div>
+            </div>
+
+            <div class="receipt-items" id="receipt-items">
+                <!-- الأصناف بتتضاف هنا بالـ JS -->
+            </div>
+
+            <div class="receipt-footer">
+                <div class="total-row">
+                    <span style="font-family: 'Cairo';">الخصم</span>
+                    <span id="discount-val">0.0</span>
+                </div>
+                <div class="total-row">
+                    <span class="total-badge">الاجمالي</span>
+                    <span id="total-val">0</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-panel">
+            <button type="button" class="cat-btn active" data-category="ice-coffee">Ice Coffee</button>
+            <button type="button" class="cat-btn" data-category="milkshake">MilkShake</button>
+            <button type="button" class="cat-btn" data-category="mocktail">Mocktail</button>
+        </section>
+
+        <section class="products-panel" id="products-grid">
+            <!-- المنتجات بتتغير هنا حسب التصنيف بالـ JS -->
+        </section>
+
+        <aside class="pos-actions-panel">
+            <button type="button" class="pos-side-btn" id="pay-cash">
+                <i class="fa-solid fa-money-bill-wave" style="font-size: 26px;"></i>
+                <span>كاش</span>
+            </button>
+            <button type="button" class="pos-side-btn" id="pay-visa">
+                <i class="fa-brands fa-cc-visa" style="font-size: 28px;"></i>
+                <span>فيزا</span>
+            </button>
+            <button type="button" class="pos-side-btn" id="send-order">
+                <i class="fa-solid fa-paper-plane" style="font-size: 26px;"></i>
+                <span>إرسال</span>
+            </button>
+            <button type="button" class="pos-side-btn" id="print-receipt">
+                <i class="fa-solid fa-print" style="font-size: 26px;"></i>
+                <span>طباعة</span>
+            </button>
+            <button type="button" class="pos-side-btn" id="cancel-order">
+                <i class="fa-regular fa-circle-xmark" style="font-size: 28px;"></i>
+                <span>إلغاء</span>
+            </button>
+            <button type="button" class="pos-side-btn" id="add-note">
+                <i class="fa-regular fa-comment" style="font-size: 26px;"></i>
+                <span>ملحوظة</span>
+            </button>
+        </aside>
+    </div>
+
+    <!-- هيكل الفاتورة للطباعة فقط (مخفي على الشاشة العادية) -->
+    <div id="printable-receipt" class="printable-receipt" dir="rtl">
+        <div class="print-header">
+            <h2 style="font-family: 'Comic Neue', sans-serif; margin-bottom: 4px;">Falcons Cafe</h2>
+            <p id="print-table-num">ترابيزة: T.12</p>
+            <p id="print-date-time" dir="ltr">12/11/2026 - 10:30 AM</p>
+            <p>الكاشير: TheShahyn</p>
+        </div>
+
+        <hr class="print-divider">
+
+        <table class="print-items-table">
+            <thead>
+                <tr>
+                    <th style="text-align: right;">الصنف</th>
+                    <th style="text-align: left;">السعر</th>
+                </tr>
+            </thead>
+            <tbody id="print-items-body"></tbody>
+        </table>
+
+        <hr class="print-divider">
+
+        <div class="print-totals">
+            <div class="print-total-row">
+                <span>المجموع:</span>
+                <span id="print-subtotal">0</span>
+            </div>
+            <div class="print-total-row">
+                <span>الخصم:</span>
+                <span id="print-discount">0.0</span>
+            </div>
+            <div class="print-total-row grand-total">
+                <span>الإجمالي النهائي:</span>
+                <span id="print-final-total">0</span>
+            </div>
+        </div>
+
+        <hr class="print-divider">
+
+        <div class="print-footer">
+            <p>شكراً لزيارتكم!</p>
+            <p style="font-size: 12px; font-family: 'Comic Neue', sans-serif;">Powered by Base Line Solution</p>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>

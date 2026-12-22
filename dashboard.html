@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Falcons POS - Dashboard</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header class="dash-header">
+        <div class="header-info">
+            <div>Base Line Solution</div>
+            <div>+01553437992</div>
+        </div>
+        <div class="logo-box" style="margin:0;">
+            <img src="./logo.jfif" alt="Falcons" style="width: 90px;">
+            <h2 style="font-size: 26px;">Falcons</h2>
+        </div>
+        <div class="header-info">
+            <div style="font-family: 'Cairo';">الدعم الفني</div>
+            <div>7\24</div>
+            <div>Eng. Shahyn</div>
+        </div>
+    </header>
+
+    <main class="dash-grid">
+        <div class="cards-row">
+            <div class="dash-card" data-action="tables">
+                <img src="./tables.jfif" alt="الترابيزات">
+                <span>الترابيزات</span>
+            </div>
+            <div class="dash-card" data-action="change-captain">
+                <img src="./Change Captian.jfif" alt="بدل الكابتن">
+                <span>بدل الكابتن</span>
+            </div>
+            <div class="dash-card" data-action="close-shift">
+                <img src="./close shift.jpg" alt="اقفل شفت">
+                <span>اقفل شفت</span>
+            </div>
+            <div class="dash-card" data-action="end-day">
+                <img src="./close day.jfif" alt="اقفل خلينا نروح">
+                <span>اقفل خلينا نروح</span>
+            </div>
+        </div>
+
+        <div class="cards-row">
+            <div class="dash-card" data-action="reports">
+                <img src="./reports.jfif" alt="التقارير">
+                <span>التقارير</span>
+            </div>
+            <div class="dash-card" data-action="switch-user">
+                <img src="./change user.jfif" alt="واحد تاني جه">
+                <span>واحد تاني جه</span>
+            </div>
+            <div class="dash-card" data-action="logout">
+                <img src="./shutdown.jfif" alt="انا ماشي">
+                <span>انا ماشي</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- نافذة بدل الكابتن -->
+    <div class="modal-overlay" id="change-captain-modal">
+        <div class="captain-modal" dir="rtl">
+            <div class="captain-modal-header">
+                <button type="button" class="captain-modal-btn" id="approve-captain-btn">اعتمد</button>
+                <div class="captain-modal-title">بدل الكابتن</div>
+                <button type="button" class="captain-modal-btn" id="close-captain-modal-btn">
+                    <span class="captain-modal-close-x">X</span>
+                    <span>خلاص</span>
+                </button>
+            </div>
+
+            <div class="captain-modal-body">
+                <div class="captain-field-row">
+                    <input type="text" id="captain-from" class="captain-field-input" value="Ayman" dir="ltr">
+                    <label for="captain-from" class="captain-field-label">من:</label>
+                </div>
+
+                <div class="captain-field-row">
+                    <input type="text" id="captain-to" class="captain-field-input" value="Beko" dir="ltr">
+                    <label for="captain-to" class="captain-field-label">إلى:</label>
+                </div>
+
+                <div class="captain-field-row">
+                    <input type="text" id="captain-gate" class="captain-field-input" value="1" dir="ltr">
+                    <label for="captain-gate" class="captain-field-label" dir="ltr">:Gate</label>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bottom-status-bar">
+        <div class="status-item">Simple</div>
+        <div class="status-item">Cashier</div>
+        <div class="status-item">TheShahyn</div>
+        <div class="status-item">12/11/2026</div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>

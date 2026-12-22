@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Falcons POS - Tables</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="tables-top-bar">
+        <button type="button" class="top-nav-btn" id="back-btn">
+            <i class="fa-solid fa-chevron-left" style="font-size: 28px;"></i>
+            <span>ارجع</span>
+        </button>
+        <button type="button" class="top-nav-btn" id="exit-btn">
+            <i class="fa-solid fa-power-off" style="font-size: 28px;"></i>
+            <span>براااا</span>
+        </button>
+    </header>
+
+    <div class="tables-main">
+        <div class="tables-left-section">
+            <div class="tables-grid" id="tables-grid">
+                <!-- الترابيزات هتترسم هنا بالـ JS -->
+            </div>
+
+            <div class="gates-bar">
+                <button type="button" class="gate-btn active" id="gate1-btn">Gate 1</button>
+                <button type="button" class="gate-btn" id="gate2-btn">Gate 2</button>
+            </div>
+        </div>
+
+        <aside class="tables-legend">
+            <div class="legend-item">
+                <span>جاهزة</span>
+                <span class="legend-count" id="count-ready">15</span>
+            </div>
+            <div class="legend-item">
+                <span>عليها طلب</span>
+                <span class="legend-count" id="count-occupied">0</span>
+            </div>
+            <div class="legend-item">
+                <span>طبعت</span>
+                <span class="legend-count" id="count-printed">0</span>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="bottom-status-bar">
+        <div class="status-item">Simple</div>
+        <div class="status-item">Cashier</div>
+        <div class="status-item">TheShahyn</div>
+        <div class="status-item">12/11/2026</div>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
